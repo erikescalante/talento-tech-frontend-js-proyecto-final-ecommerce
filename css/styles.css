@@ -249,6 +249,62 @@ h2 {
     font-weight: bold;
 }
 
+.cart-counter:not(:empty) {
+    background-color: #b48d49;
+    color: #342820;
+    font-size: 1.4rem;
+    font-weight: bold;
+    min-width: 2.4rem;
+    height: 2.4rem;
+    padding: 0 0.6rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-in-cart {
+    background-color: #6f5a3e;
+    color: #fff8f0;
+    cursor: default;
+}
+
+.btn-in-cart:hover {
+    transform: none;
+}
+
+.btn-remove {
+    background-color: #c94a4a;
+    color: #fff8f0;
+}
+
+.btn-checkout {
+    width: 100%;
+    padding: 1rem 2rem;
+    font-size: 1.8rem;
+}
+
+.cart-link-btn {
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.toast-message {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: #342820;
+    color: #fff8f0;
+    border: 2px solid #b48d49;
+    border-radius: 0.8rem;
+    padding: 1.2rem 2rem;
+    font-size: 1.6rem;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+}
+
 /* ------------------------------- PROMOCIONES ------------------------------ */
 
 .combo-card {
@@ -340,6 +396,99 @@ h2 {
 /* -------------------------------------------------------------------------- */
 /*                                   CARRITO                                  */
 /* -------------------------------------------------------------------------- */
+.cards-container {
+    width: 100%;
+    max-width: 94rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin: 2rem 0;
+}
+
+.empty-cart-message {
+    font-size: 2.2rem;
+    text-align: center;
+    padding: 3rem 2rem;
+    background-color: #342820;
+    border-radius: 1rem;
+    width: 100%;
+    max-width: 60rem;
+}
+
+.cart-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 1rem 0 2.5rem;
+}
+
+.cart-actions .btn {
+    margin-top: 0;
+}
+
+#purchase-summary {
+    width: 100%;
+    max-width: 60rem;
+    background-color: #342820;
+    border-radius: 1rem;
+    padding: 2.5rem 3rem;
+    margin-bottom: 3rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#purchase-summary:empty {
+    display: none;
+}
+
+#purchase-summary h2 {
+    margin: 0;
+    align-self: stretch;
+    text-align: center;
+}
+
+.summary-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    border-bottom: 1px solid #5c4638;
+    padding-bottom: 1.2rem;
+}
+
+.summary-item,
+.summary-row,
+.summary-discount,
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.summary-totals {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.summary-discount {
+    color: #a8e6a3;
+}
+
+.summary-total {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #fff8f0;
+    padding-top: 0.6rem;
+    border-top: 1px solid #5c4638;
+}
 
 .cart-counter:not(:empty) {
     background-color: #b48d49;
