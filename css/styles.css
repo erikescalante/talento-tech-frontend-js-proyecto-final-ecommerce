@@ -341,7 +341,19 @@ h2 {
 /*                                   CARRITO                                  */
 /* -------------------------------------------------------------------------- */
 
-
+.cart-counter:not(:empty) {
+    background-color: #b48d49;
+    color: #342820;
+    font-size: 1.4rem;
+    font-weight: bold;
+    min-width: 2.4rem;
+    height: 2.4rem;
+    padding: 0 0.6rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
 
 /* -------------------------------------------------------------------------- */
 /*                                MEDIA QUERIES                               */
