@@ -55,16 +55,17 @@
             <h1>Contact Us</h1>
             <p class="main-paragraph">Have a question about our menu, want to reserve a cozy spot in our cat lounge, or need help with an order? Write to us and the Kitten Café team will get back to you as soon as possible.</p>
         </section>
-        <form class="contact-form" action="https://formspree.io/f/xoejnzle" method="post">
+        
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/xoejnzle" method="post">
             <div class="input-group">
-                <label for="email"> Your email: </label>
-                <input id="email" type="email" name="email" required autocomplete="off">
-                <label for="fullname"> Full name: </label>
-                <input id="fullname" type="text" name="fullname" required autocomplete="off">
-            </div>  
+                <label for="email">Your email:</label>
+                <input id="email" type="email" name="email" placeholder="you@example.com" required autocomplete="off">
+                <label for="fullname">Full name:</label>
+                <input id="fullname" type="text" name="fullname" placeholder="Your full name" required autocomplete="off">
+            </div>
             <div class="input-group">
-                <label for="message"> Give me a message: </label>
-                <textarea id="message" name="message" required></textarea>
+                <label for="message">Give us a message:</label>
+                <textarea id="message" name="message" placeholder="Tell us how we can help..." required></textarea>
             </div>
             <button class="btn" type="submit">Send</button>
         </form>
