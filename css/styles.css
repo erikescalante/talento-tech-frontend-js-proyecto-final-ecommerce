@@ -351,6 +351,55 @@ h2 {
     margin-bottom: 2rem;
 }
 
+.about-section {
+    width: 100%;
+    max-width: 94rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1.5rem 0;
+}
+
+.info-grid {
+    width: 100%;
+    max-width: 94rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.info-card {
+    flex: 1 1 26rem;
+    max-width: 30rem;
+    background-color: #342820;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.info-card h2,
+.info-card h3 {
+    font-size: 2.2rem;
+    margin: 0;
+    align-self: center;
+    text-align: center;
+}
+
+.stat-number {
+    font-family: "Playpen Sans", sans-serif;
+    font-size: 4rem;
+    font-weight: bold;
+    color: #b48d49;
+}
+
 /* -------------------------------------------------------------------------- */
 /*                                  CONTACTO                                  */
 /* -------------------------------------------------------------------------- */
