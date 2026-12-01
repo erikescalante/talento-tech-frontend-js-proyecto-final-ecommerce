@@ -16,7 +16,7 @@ const createStatCard = (count, label, description) => {
     text.textContent = description;
 
     const link = document.createElement("a");
-    link.href = "../index.html";
+    link.href = "/";
     link.classList.add("btn", "cart-link-btn");
     link.textContent = "View Menu";
 
@@ -33,9 +33,9 @@ const renderAboutStats = async () => {
     if (!statsContainer) return;
 
     const [drinks, desserts, combos] = await Promise.all([
-        fetchJSON("../data/drinks.json"),
-        fetchJSON("../data/desserts.json"),
-        fetchJSON("../data/combos.json")
+        fetchJSON("/data/drinks.json"),
+        fetchJSON("/data/desserts.json"),
+        fetchJSON("/data/combos.json")
     ]);
 
     const fragment = document.createDocumentFragment();
@@ -56,7 +56,7 @@ const renderFaq = async () => {
     const faqContainer = document.getElementById("faq-container");
     if (!faqContainer) return;
 
-    const faqs = await fetchJSON("../data/faqs.json");
+    const faqs = await fetchJSON("/data/faqs.json");
     if (!faqs || faqs.length === 0) return;
 
     const fragment = document.createDocumentFragment();
@@ -99,7 +99,7 @@ const renderFaq = async () => {
 document.addEventListener("DOMContentLoaded", () => {
     const cart = getCart();
     updateCounter(cart);
-    renderFooter("footer-about", "../data/footer-links.json", "../");
+    renderFooter("footer-about", "/data/footer-links.json", "/");
     renderAboutStats();
     renderFaq();
 });

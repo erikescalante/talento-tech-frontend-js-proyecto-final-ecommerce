@@ -20,6 +20,6 @@ const initContactForm = () => {
 document.addEventListener("DOMContentLoaded", () => {
     const cart = getCart();
     updateCounter(cart);
-    renderFooter("footer-contact", "../data/footer-links.json", "../");
+    renderFooter("footer-contact", "/data/footer-links.json", "/");
     initContactForm();
 });

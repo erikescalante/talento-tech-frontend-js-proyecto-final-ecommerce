@@ -85,7 +85,7 @@ const renderCartActions = (cart, actionsContainer) => {
     if (!actionsContainer) return;
 
     const menuLink = document.createElement("a");
-    menuLink.href = "../index.html";
+    menuLink.href = "/";
     menuLink.classList.add("btn", "cart-link-btn");
     menuLink.textContent = cart.length ? "Continue Shopping" : "Explore Menu";
     actionsContainer.appendChild(menuLink);
@@ -130,7 +130,7 @@ const renderShoppingCart = () => {
     cart.forEach((product, index) => {
         const card = createCard(
             product,
-            "../",
+            "/",
             "remove from cart",
             "btn-remove",
             () => {
@@ -147,6 +147,6 @@ const renderShoppingCart = () => {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
-    renderFooter("footer-shopping-cart", "../data/footer-links.json", "../");
+    renderFooter("footer-shopping-cart", "/data/footer-links.json", "/");
     renderShoppingCart();
 });

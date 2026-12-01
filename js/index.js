@@ -17,7 +17,7 @@ const renderSection = (titleText, items, container, cart) => {
         const inCart = isProductInCart(cart, item);
         const card = createCard(
             item,
-            "./",
+            "/",
             inCart ? "in cart" : "add to cart",
             inCart ? "btn-in-cart" : "",
             (event) => {
@@ -41,9 +41,9 @@ const renderHome = async (cart) => {
     if (!mainContainer) return;
 
     const [drinks, desserts, combos] = await Promise.all([
-        fetchJSON("./data/drinks.json"),
-        fetchJSON("./data/desserts.json"),
-        fetchJSON("./data/combos.json")
+        fetchJSON("/data/drinks.json"),
+        fetchJSON("/data/desserts.json"),
+        fetchJSON("/data/combos.json")
     ]);
 
     renderSection("Our Drinks", drinks, mainContainer, cart);
@@ -55,5 +55,5 @@ document.addEventListener("DOMContentLoaded", () => {
     const cart = getCart();
     updateCounter(cart);
     renderHome(cart);
-    renderFooter("footer-home", "./data/footer-links.json", "./");
+    renderFooter("footer-home", "/data/footer-links.json", "/");
 });
