@@ -400,6 +400,56 @@ h2 {
     color: #b48d49;
 }
 
+.faq-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.faq-item {
+    background-color: #342820;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.faq-question {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: inherit;
+    font-family: inherit;
+    font-size: 1.8rem;
+    font-weight: bold;
+    padding: 1.6rem 2rem;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    gap: 1rem;
+}
+
+.faq-indicator {
+    color: #b48d49;
+    font-size: 2.2rem;
+    line-height: 1;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 2rem 1.6rem;
+    line-height: 1.5;
+    color: #e6d5bc;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
 /* -------------------------------------------------------------------------- */
 /*                                  CONTACTO                                  */
 /* -------------------------------------------------------------------------- */

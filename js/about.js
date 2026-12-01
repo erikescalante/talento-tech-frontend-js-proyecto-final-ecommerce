@@ -52,9 +52,54 @@ const renderAboutStats = async () => {
     statsContainer.appendChild(fragment);
 };
 
+const renderFaq = async () => {
+    const faqContainer = document.getElementById("faq-container");
+    if (!faqContainer) return;
+
+    const faqs = await fetchJSON("../data/faqs.json");
+    if (!faqs || faqs.length === 0) return;
+
+    const fragment = document.createDocumentFragment();
+
+    for (const item of faqs) {
+        const faqItem = document.createElement("article");
+        faqItem.classList.add("faq-item");
+
+        const toggleBtn = document.createElement("button");
+        toggleBtn.type = "button";
+        toggleBtn.classList.add("faq-question");
+
+        const questionText = document.createElement("span");
+        questionText.textContent = item.question;
+
+        const indicator = document.createElement("span");
+        indicator.classList.add("faq-indicator");
+        indicator.textContent = "+";
+
+        toggleBtn.appendChild(questionText);
+        toggleBtn.appendChild(indicator);
+
+        const answer = document.createElement("p");
+        answer.classList.add("faq-answer");
+        answer.textContent = item.answer;
+
+        toggleBtn.addEventListener("click", () => {
+            faqItem.classList.toggle("active");
+            indicator.textContent = faqItem.classList.contains("active") ? "-" : "+";
+        });
+
+        faqItem.appendChild(toggleBtn);
+        faqItem.appendChild(answer);
+        fragment.appendChild(faqItem);
+    }
+
+    faqContainer.appendChild(fragment);
+};
+
 document.addEventListener("DOMContentLoaded", () => {
     const cart = getCart();
     updateCounter(cart);
     renderFooter("footer-about", "../data/footer-links.json", "../");
     renderAboutStats();
+    renderFaq();
 });

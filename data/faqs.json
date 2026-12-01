@@ -1,0 +1,18 @@
+[
+    {
+        "question": "How does the shopping cart work?",
+        "answer": "You can add one unit of each drink, dessert, or combo from the Home page. Your selection is saved automatically in your browser storage."
+    },
+    {
+        "question": "What are Kitten Combos?",
+        "answer": "Kitten Combos pair popular drinks and desserts at a special discounted price compared to ordering each item separately."
+    },
+    {
+        "question": "Where is Kitten Café located?",
+        "answer": "We are a cozy themed café located at Av. Corrientes 1240, Buenos Aires, open every day for coffee lovers and cat fans."
+    },
+    {
+        "question": "How can I contact the team?",
+        "answer": "Visit our Contact page to send us a message directly, or reach out through the social links in the footer."
+    }
+]
