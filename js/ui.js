@@ -104,7 +104,6 @@ export const renderFooter = async (footerId, jsonPath, imgPath) => {
 
         const parragraph = document.createElement("p");
         parragraph.textContent = "Website created by Erik Escalante for the Front-End JS course.";
-        parragraph.classList.add("parragraph")
 
         const nav = document.createElement("nav");
         const ul = document.createElement("ul");

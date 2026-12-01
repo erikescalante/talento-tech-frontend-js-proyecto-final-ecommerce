@@ -14,17 +14,17 @@ Bienvenido al repositorio de **Kitten Café**, un proyecto de e-commerce desarro
 
 ## Sobre el proyecto
 
-**Kitten Café** es una cafetería online ficticia que combina dos cosas que van muy bien juntas: el café y los gatos. La idea fue crear una página agradable y fácil de recorrer, con una estética cálida y detalles inspirados en el mundo de las cafeterías.
+**Kitten Café** es una cafetería online ficticia que combina dos cosas que van muy bien juntas: el café y los gatos. La idea fue crear una página agradable, dinámica y fácil de recorrer, con una estética cálida y detalles inspirados en el mundo de las cafeterías.
 
-Este proyecto forma parte de mi aprendizaje en desarrollo frontend. Me sirvió para practicar la estructura de páginas con HTML, trabajar los estilos con CSS y pensar cómo se adapta un sitio a distintos tamaños de pantalla.
+Este proyecto forma parte de mi aprendizaje en desarrollo frontend. Me sirvió para practicar la estructura semántica con HTML, el diseño adaptable con CSS y la interactividad en JavaScript mediante módulos ES, carga asíncrona de datos en JSON, manipulación del DOM y persistencia en el navegador.
 
 
 ## ¿Qué podés encontrar en él?
 
-- **Inicio:** una presentación de Kitten Café y un catálogo con bebidas y postres.
-- **Carrito:** una página para ver la selección de productos y continuar con el proceso de compra.
-- **Contacto:** un formulario para enviar consultas o mensajes.
-- **Sobre nosotros:** una sección para conocer el concepto de la cafetería.
+- **Inicio:** catálogo dinámico de bebidas, postres y combos con descuento cargados desde archivos JSON, con botones para agregar productos al carrito y un contador actualizado en tiempo real.
+- **Carrito:** visualización de los productos seleccionados, resumen de compra con detalle de ahorro en combos y total, y opciones para quitar ítems, vaciar el carrito o completar la compra con persistencia en `localStorage`.
+- **Contacto:** información de ubicación, horarios y canales de contacto junto con un formulario validado para enviar consultas.
+- **Sobre nosotros:** presentación de la cafetería, tarjetas con estadísticas dinámicas del menú y una sección interactiva de preguntas frecuentes (FAQ).
 
 ## Un poco acerca del diseño
 
@@ -34,11 +34,13 @@ También trabajé en la adaptación a distintos dispositivos, las tarjetas de pr
 
 ## Tecnologías utilizadas
 
-- **HTML5** para organizar el contenido.
-- **CSS3** para los estilos, las tarjetas y la distribución de los elementos.
-- **Flexbox y CSS Grid** para armar los diseños.
-- **Media Queries** para adaptar la página a diferentes pantallas.
-- **Google Fonts**: Playpen Sans y Comic Relief.
+- **HTML5** para organizar el contenido de forma semántica.
+- **CSS3** (Flexbox y Media Queries) para los estilos, tarjetas, diseño responsivo y animaciones simples.
+- **JavaScript (ES6+ / Módulos ES)** para la lógica del carrito, validación de formularios y renderizado dinámico del DOM.
+- **Fetch API y JSON** para cargar dinámicamente los productos, enlaces del footer y preguntas frecuentes.
+- **Web Storage API (`localStorage`)** para guardar el estado del carrito entre sesiones.
+- **Formspree** para el envío del formulario de contacto.
+- **Tipografías locales (`@font-face`)**: Playpen Sans y Comic Relief (Google Fonts).
 - **Git y GitHub** para llevar el control de versiones y compartir el proyecto.
 
 ## Estructura del proyecto
@@ -49,10 +51,12 @@ ecommerce-js/
 ├── css/
 │   └── styles.css                        # Hoja de estilos global del proyecto
 │
-├── data/                                 # Archivos JSON con los datos del catálogo
+├── data/                                 # Archivos JSON con los datos del sitio
 │   ├── combos.json
 │   ├── desserts.json
-│   └── drinks.json
+│   ├── drinks.json
+│   ├── faqs.json
+│   └── footer-links.json
 │
 ├── fonts/                                # Fuentes utilizadas en las páginas del sitio
 │
@@ -62,23 +66,20 @@ ecommerce-js/
 │   ├── about.js
 │   ├── contact.js
 │   ├── index.js
-│   ├── products.js
 │   ├── shopping-cart-functions.js
 │   ├── shopping-cart.js
 │   ├── storage.js
 │   └── ui.js
 │
 ├── pages/
-│   ├── about.html                        # Información sobre la cafetería
-│   ├── contact.html                      # Formulario de contacto
+│   ├── about.html                        # Información sobre la cafetería y FAQ
+│   ├── contact.html                      # Información y formulario de contacto
 │   └── shopping-cart.html                # Página del carrito de compras
 │
 ├── .gitignore                            # Exclusión de archivos temporales del sistema
 ├── index.html                            # Página principal (Home)
 ├── LICENSE                               # Licencia del proyecto
 └── README.md                             # Documentación del repositorio
-
-
 ```
 
 ---

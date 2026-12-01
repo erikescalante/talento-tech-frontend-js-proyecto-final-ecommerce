@@ -1,4 +1,4 @@
-import { getCart, emptyCartStorage } from "./storage.js";
+import { getCart } from "./storage.js";
 import { renderFooter, updateCounter, createCard, dotsForNumber, showMessage } from "./ui.js";
 import { deleteProduct, emptyCart } from "./shopping-cart-functions.js";
 
@@ -71,8 +71,7 @@ const renderPurchaseSummary = (cart, summaryContainer) => {
     checkoutBtn.textContent = "Complete Purchase";
     checkoutBtn.addEventListener("click", () => {
         showMessage(`Thank you for your purchase at Kitten Café! Total: $${dotsForNumber(total)}`);
-        emptyCartStorage();
-        updateCounter([]);
+        emptyCart();
         renderShoppingCart();
     });
 
